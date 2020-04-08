@@ -12,13 +12,13 @@ Creates a SilverOS account with
 **Request Body**:
 `{"email": "test@example.com", "username": "admin", "password": "admin"}`
 ***
-### `/accounts/data` POST
+### `/accounts/data` GET
 Returns all data on a SilverOS. Requires authentication.
 ***
-### `/global/startup` POST
+### `/global/startup` GET
 Returns the startup message.
 ***
-### `/global/version` POST
+### `/global/version` GET
 Returns the latest version of SilverOS.
 ***
 
